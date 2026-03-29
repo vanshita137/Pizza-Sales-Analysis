@@ -47,8 +47,8 @@ Data preparation steps:
 ## 🖼️ Dashboard Preview
 ## 🖼️ Dashboard Preview
 
-![Dashboard 1](images/Dashboard_1.png)
-![Dashboard 2](images/Dashboard_2.png)
+![Dashboard_1](Image/Dashboard_1.png)
+![Dashboard_2](Image/Dashboard_2.png)
 
 ---
 
